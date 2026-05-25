@@ -1,0 +1,30 @@
+[
+  {
+    "id": "c1",
+    "slug": "fragancias",
+    "name": "Fragancias",
+    "description": "Aromas que cuentan historias.",
+    "cover": "/media/site/category-fragancias.jpg"
+  },
+  {
+    "id": "c2",
+    "slug": "cuidado-piel",
+    "name": "Cuidado de la piel",
+    "description": "Rituales suaves, resultados visibles.",
+    "cover": "/media/site/category-skincare.jpg"
+  },
+  {
+    "id": "c3",
+    "slug": "accesorios",
+    "name": "Accesorios",
+    "description": "Detalles que abrazan tu estilo.",
+    "cover": "/media/site/category-accesorios.jpg"
+  },
+  {
+    "id": "c4",
+    "slug": "hogar",
+    "name": "Hogar & Aroma",
+    "description": "Tu espacio, tu refugio.",
+    "cover": "/media/site/category-hogar.jpg"
+  }
+]
