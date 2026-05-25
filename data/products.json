@@ -1,0 +1,95 @@
+[
+  {
+    "id": "p1",
+    "slug": "perfume-luna-rosa",
+    "name": "Eau de Parfum Luna Rosa",
+    "tagline": "Notas de rosa, vainilla y almendra",
+    "description": "Una fragancia envolvente pensada para acompañarte de día y de noche. Florida, cálida y con un toque dulce que permanece sin abrumar.",
+    "price": 14900000,
+    "currency": "COP",
+    "images": [
+      { "src": "/media/products/placeholder-1.svg", "alt": "Perfume Luna Rosa" }
+    ],
+    "category": "fragancias",
+    "tags": ["bestseller", "floral"],
+    "stock": 24,
+    "featured": true
+  },
+  {
+    "id": "p2",
+    "slug": "serum-vitamina-c",
+    "name": "Sérum Iluminador Vitamina C",
+    "tagline": "Brillo natural cada mañana",
+    "description": "Sérum ligero con 10% de vitamina C estabilizada y ácido hialurónico. Devuelve luminosidad y suaviza la textura.",
+    "price": 8900000,
+    "currency": "COP",
+    "images": [
+      { "src": "/media/products/placeholder-2.svg", "alt": "Sérum Vitamina C" }
+    ],
+    "category": "cuidado-piel",
+    "tags": ["nuevo"],
+    "stock": 40,
+    "featured": true
+  },
+  {
+    "id": "p3",
+    "slug": "collar-perla-rose",
+    "name": "Collar Perla Rosé",
+    "tagline": "Pieza minimal, presencia eterna",
+    "description": "Collar de baño en oro rosé con perla de agua dulce. Hecho a mano en Colombia.",
+    "price": 12500000,
+    "currency": "COP",
+    "images": [
+      { "src": "/media/products/placeholder-3.svg", "alt": "Collar Perla Rosé" }
+    ],
+    "category": "accesorios",
+    "stock": 12,
+    "featured": true
+  },
+  {
+    "id": "p4",
+    "slug": "vela-jardin-secreto",
+    "name": "Vela Jardín Secreto",
+    "tagline": "Peonía, té blanco y madera suave",
+    "description": "Vela artesanal de cera vegetal, 40 horas de duración. Su aroma transforma cualquier rincón en un ritual.",
+    "price": 6900000,
+    "currency": "COP",
+    "images": [
+      { "src": "/media/products/placeholder-4.svg", "alt": "Vela Jardín Secreto" }
+    ],
+    "category": "hogar",
+    "tags": ["artesanal"],
+    "stock": 30,
+    "featured": true
+  },
+  {
+    "id": "p5",
+    "slug": "bruma-corporal-jazmin",
+    "name": "Bruma Corporal Jazmín",
+    "tagline": "Frescura ligera para todo el día",
+    "description": "Bruma hidratante con jazmín y aceite de jojoba. Perfuma sin marcar la piel.",
+    "price": 5400000,
+    "currency": "COP",
+    "images": [
+      { "src": "/media/products/placeholder-5.svg", "alt": "Bruma Corporal Jazmín" }
+    ],
+    "category": "fragancias",
+    "stock": 50,
+    "featured": false
+  },
+  {
+    "id": "p6",
+    "slug": "mascarilla-rosa-mosqueta",
+    "name": "Mascarilla Rosa Mosqueta",
+    "tagline": "Reparación nocturna",
+    "description": "Mascarilla overnight con aceite de rosa mosqueta y centella asiática. Despiertas con la piel renovada.",
+    "price": 7200000,
+    "currency": "COP",
+    "images": [
+      { "src": "/media/products/placeholder-6.svg", "alt": "Mascarilla Rosa Mosqueta" }
+    ],
+    "category": "cuidado-piel",
+    "stock": 28,
+    "featured": false
+  }
+]
